@@ -31,7 +31,48 @@
     githubUrl: "https://github.com/username/repository"
   }
 */
-const projects = [];
+const projects = [
+  {
+    title: "Calculator",
+    description: "A responsive calculator that performs basic mathematical operations with a clean and easy-to-use interface.",
+    image: "images/calculator.png",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "#",
+    githubUrl: "#"
+  },
+  {
+    title: "Tic Tac Toe",
+    description: "An interactive two-player game with turn-based gameplay, win detection, and a simple user-friendly design.",
+    image: "images/tic-tac-toe.png",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "#",
+    githubUrl: "#"
+  },
+  {
+    title: "Weather Detector",
+    description: "A weather application that displays temperature, humidity, and current weather conditions for different locations.",
+    image: "images/weather.png",
+    technologies: ["HTML", "CSS", "JavaScript", "Weather API"],
+    liveUrl: "#",
+    githubUrl: "#"
+  },
+  {
+    title: "ID Card Generator",
+    description: "A useful tool that lets users enter their details and generate a personalized digital ID card.",
+    image: "images/id-card.png",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "#",
+    githubUrl: "#"
+  },
+  {
+    title: "Bakery Website",
+    description: "A modern and responsive bakery website featuring delicious products, attractive layouts, and a smooth browsing experience.",
+    image: "images/bakery.png",
+    technologies: ["HTML", "CSS", "JavaScript"],
+    liveUrl: "#",
+    githubUrl: "#"
+  }
+];
 
 document.addEventListener("DOMContentLoaded", () => {
   const $ = (selector, scope = document) => scope.querySelector(selector);

@@ -67,9 +67,9 @@ const projects = [
   {
     title: "Bakery Website",
     description: "A modern and responsive bakery website featuring delicious products, attractive layouts, and a smooth browsing experience.",
-    image: "images/bakery.png",
+    image: "bakery.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "imaginative-lebkuchen-9ea157.netlify.app",
+    liveUrl: "https://splendid-crostata-11c7e2.netlify.app",
     githubUrl: "#"
   }
 ];

@@ -59,7 +59,7 @@ const projects = [
   {
     title: "ID Card Generator",
     description: "A useful tool that lets users enter their details and generate a personalized digital ID card.",
-    image: "images/id-card.png",
+    image: "id-card.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://jocular-torte-392b54.netlify.app",
     githubUrl: "#"

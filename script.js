@@ -37,7 +37,7 @@ const projects = [
     description: "A responsive calculator that performs basic mathematical operations with a clean and easy-to-use interface.",
     image: "images/calculator.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "#",
+    liveUrl: " ",
     githubUrl: "https://fluffy-speculoos-5bea50.netlify.app"
   },
   {
@@ -45,7 +45,7 @@ const projects = [
     description: "An interactive two-player game with turn-based gameplay, win detection, and a simple user-friendly design.",
     image: "images/Screenshot 2026-12-01 143822.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "#",
+    liveUrl: " ",
     githubUrl: "https://tangerine-malasada-e8bb77.netlify.app"
   },
   {
@@ -61,7 +61,7 @@ const projects = [
     description: "A useful tool that lets users enter their details and generate a personalized digital ID card.",
     image: "images/id-card.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "#",
+    liveUrl: " ",
     githubUrl: "https://jocular-torte-392b54.netlify.app"
   },
   {

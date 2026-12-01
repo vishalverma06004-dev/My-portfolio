@@ -43,7 +43,7 @@ const projects = [
   {
     title: "Tic Tac Toe",
     description: "An interactive two-player game with turn-based gameplay, win detection, and a simple user-friendly design.",
-    image: "images/tic-tac-toe.png",
+    image: "images/Screenshot 2026-12-01 143822.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "#",
     githubUrl: "https://tangerine-malasada-e8bb77.netlify.app"

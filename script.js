@@ -35,7 +35,7 @@ const projects = [
   {
     title: "Calculator",
     description: "A responsive calculator that performs basic mathematical operations with a clean and easy-to-use interface.",
-    image: "images/calculator.png",
+    image: "calculator.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://fluffy-speculoos-5bea50.netlify.app",
     githubUrl: "#"
@@ -43,7 +43,7 @@ const projects = [
   {
     title: "Tic Tac Toe",
     description: "An interactive two-player game with turn-based gameplay, win detection, and a simple user-friendly design.",
-    image: "images/Screenshot 2026-12-01 143822.png",
+    image: "Screenshot 2026-12-01 143822.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://tangerine-malasada-e8bb77.netlify.app",
     githubUrl: "#"

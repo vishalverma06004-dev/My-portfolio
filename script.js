@@ -38,7 +38,7 @@ const projects = [
     image: "images/calculator.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://fluffy-speculoos-5bea50.netlify.app",
-    githubUrl: ""
+    githubUrl: "#"
   },
   {
     title: "Tic Tac Toe",
@@ -46,7 +46,7 @@ const projects = [
     image: "images/Screenshot 2026-12-01 143822.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://tangerine-malasada-e8bb77.netlify.app",
-    githubUrl: ""
+    githubUrl: "#"
   },
   {
     title: "Weather Detector",
@@ -62,7 +62,7 @@ const projects = [
     image: "images/id-card.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://jocular-torte-392b54.netlify.app",
-    githubUrl: ""
+    githubUrl: "#"
   },
   {
     title: "Bakery Website",

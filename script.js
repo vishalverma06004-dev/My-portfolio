@@ -53,7 +53,7 @@ const projects = [
     description: "A weather application that displays temperature, humidity, and current weather conditions for different locations.",
     image: "images/weather.png",
     technologies: ["HTML", "CSS", "JavaScript", "Weather API"],
-    liveUrl: "#",
+    liveUrl: "https://loquacious-sorbet-dc59a3.netlify.app",
     githubUrl: "#"
   },
   {
@@ -69,7 +69,7 @@ const projects = [
     description: "A modern and responsive bakery website featuring delicious products, attractive layouts, and a smooth browsing experience.",
     image: "images/bakery.png",
     technologies: ["HTML", "CSS", "JavaScript"],
-    liveUrl: "#",
+    liveUrl: "imaginative-lebkuchen-9ea157.netlify.app",
     githubUrl: "#"
   }
 ];

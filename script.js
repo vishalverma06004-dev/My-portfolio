@@ -51,7 +51,7 @@ const projects = [
   {
     title: "Weather Detector",
     description: "A weather application that displays temperature, humidity, and current weather conditions for different locations.",
-    image: "images/weather.png",
+    image: "weather.png",
     technologies: ["HTML", "CSS", "JavaScript", "Weather API"],
     liveUrl: "https://loquacious-sorbet-dc59a3.netlify.app",
     githubUrl: "#"

@@ -38,7 +38,7 @@ const projects = [
     image: "calculator.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://fluffy-speculoos-5bea50.netlify.app",
-    githubUrl: "#"
+    githubUrl: "https://github.com/vishalverma06004-dev/Calculator"
   },
   {
     title: "Tic Tac Toe",
@@ -46,7 +46,7 @@ const projects = [
     image: "Screenshot 2026-12-01 143822.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://tangerine-malasada-e8bb77.netlify.app",
-    githubUrl: "#"
+    githubUrl: "https://github.com/vishalverma06004-dev/TIC-TAC-TOE"
   },
   {
     title: "Weather Detector",
@@ -54,7 +54,7 @@ const projects = [
     image: "weather.png",
     technologies: ["HTML", "CSS", "JavaScript", "Weather API"],
     liveUrl: "https://loquacious-sorbet-dc59a3.netlify.app",
-    githubUrl: "#"
+    githubUrl: "https://github.com/vishalverma06004-dev/Weather-detector"
   },
   {
     title: "ID Card Generator",
@@ -62,7 +62,7 @@ const projects = [
     image: "id-card.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://jocular-torte-392b54.netlify.app",
-    githubUrl: "#"
+    githubUrl: "https://github.com/vishalverma06004-dev/ID-card-generator"
   },
   {
     title: "Bakery Website",
@@ -70,7 +70,7 @@ const projects = [
     image: "bakery.png",
     technologies: ["HTML", "CSS", "JavaScript"],
     liveUrl: "https://splendid-crostata-11c7e2.netlify.app",
-    githubUrl: "#"
+    githubUrl: "https://github.com/vishalverma06004-dev/Bakery-website"
   }
 ];
 

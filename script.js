@@ -355,7 +355,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       const emailLink = $('[data-email]');
       const recipient = emailLink ? emailLink.getAttribute("href").replace(/^mailto:/i, "") : "";
-      if (!recipient || recipient.includes("vishalverma06004@gmail.com")) {
+     if (!recipient) {
         if (formStatus) formStatus.textContent = "Please add your real email address to the contact section first.";
         return;
       }
